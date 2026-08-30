@@ -1,0 +1,136 @@
+.app-shell {
+  min-height: 100svh;
+  background:
+    radial-gradient(1200px 500px at 10% -10%, #dbe8ff 0%, transparent 55%),
+    radial-gradient(900px 400px at 100% 0%, #eef3ff 0%, transparent 50%),
+    #f4f7fb;
+}
+
+.app-header {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e7eef8;
+  padding-inline: 28px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-mark {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #1677ff;
+  color: #fff;
+  font-size: 20px;
+}
+
+.app-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: block;
+  box-shadow: 0 6px 16px rgba(22, 119, 255, 0.28);
+}
+
+.header-title {
+  margin: 0 !important;
+  line-height: 1.15 !important;
+  color: #102039;
+}
+
+.header-subtitle {
+  display: block;
+  font-size: 12px;
+  color: #5b6b80;
+}
+
+.app-content {
+  padding: 24px 28px 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.panel-card {
+  box-shadow: 0 10px 30px rgba(22, 50, 92, 0.06);
+  border: 1px solid #e8eef6;
+}
+
+.preview-card {
+  min-height: 100%;
+}
+
+.html-dragger {
+  background: #f8fbff !important;
+  border-radius: 12px !important;
+}
+
+.html-editor textarea {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.source-meta {
+  margin: 16px 0 0 !important;
+}
+
+.document-list {
+  margin-top: 16px;
+  max-height: 280px;
+  overflow: auto;
+  border: 1px solid #e8eef6;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.doc-item {
+  cursor: pointer;
+  padding-inline: 12px !important;
+}
+
+.doc-item-active {
+  background: #eef4ff;
+}
+
+.preview-stage {
+  background:
+    radial-gradient(circle at top, #f7faff 0%, #e8eef6 70%);
+  border-radius: 12px;
+  padding: 16px;
+  min-height: 720px;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+}
+
+.preview-scaler {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.preview-frame {
+  display: block;
+  border: 0;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(16, 32, 57, 0.12);
+}
+
+@media (max-width: 768px) {
+  .app-header,
+  .app-content {
+    padding-inline: 16px;
+  }
+
+  .preview-stage {
+    min-height: 480px;
+  }
+}

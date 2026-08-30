@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#1677ff"/>
+  <path d="M12 24.5L8 32l4 7.5" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20.5 24.5L24.5 32l-4 7.5" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 32h7" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M34 32l3.2-3.2M34 32l3.2 3.2" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41.5 16.5h10.5L58 22.5V47.5a3 3 0 0 1-3 3H44.5a3 3 0 0 1-3-3V19.5a3 3 0 0 1 3-3Z" fill="#fff"/>
+  <path d="M52 16.5V22h5.5" fill="#E8F1FF"/>
+  <path d="M52 16.5L57.5 22H53a1 1 0 0 1-1-1V16.5Z" fill="#D6E6FF"/>
+  <text x="49.2" y="41.5" text-anchor="middle" fill="#1677ff" font-family="Arial, Helvetica, sans-serif" font-size="8.2" font-weight="700">PDF</text>
+</svg>

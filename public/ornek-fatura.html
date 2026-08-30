@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ornek Fatura</title>
+    <style>
+      body {
+        font-family: Georgia, 'Times New Roman', serif;
+        color: #1a2332;
+        padding: 32px 40px;
+        background: #fff;
+      }
+      .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        border-bottom: 3px solid #1677ff;
+        padding-bottom: 20px;
+        margin-bottom: 28px;
+      }
+      .brand {
+        font-size: 28px;
+        font-weight: 700;
+        color: #1677ff;
+      }
+      .meta { text-align: right; color: #5c6b7a; font-size: 13px; line-height: 1.7; }
+      .grid { display: flex; gap: 24px; margin-bottom: 28px; }
+      .box {
+        flex: 1;
+        background: #f5f8ff;
+        border-radius: 8px;
+        padding: 16px 18px;
+      }
+      .box h2 {
+        font-size: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: #1677ff;
+        margin: 0 0 8px;
+      }
+      table { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+      th {
+        text-align: left;
+        background: #1677ff;
+        color: #fff;
+        padding: 10px 12px;
+        font-size: 13px;
+      }
+      td { padding: 10px 12px; border-bottom: 1px solid #e8edf5; font-size: 14px; }
+      .right { text-align: right; }
+      .totals { margin-left: auto; width: 280px; font-size: 14px; }
+      .totals .row { display: flex; justify-content: space-between; padding: 6px 0; }
+      .grand {
+        border-top: 2px solid #1677ff;
+        margin-top: 8px;
+        padding-top: 10px;
+        font-weight: 700;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="header">
+      <div>
+        <div class="brand">Nova Ticaret A.Ş.</div>
+        <div>Yükleme testi için örnek HTML dosyası</div>
+      </div>
+      <div class="meta">
+        <strong>Fatura No:</strong> NV-2026-0142<br />
+        <strong>Tarih:</strong> 28 Ağustos 2026
+      </div>
+    </div>
+    <div class="grid">
+      <div class="box">
+        <h2>Fatura Eden</h2>
+        Nova Ticaret A.Ş.<br />Levent, İstanbul
+      </div>
+      <div class="box">
+        <h2>Fatura Edilen</h2>
+        Demir Yazılım Ltd. Şti.<br />Çankaya, Ankara
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Açıklama</th>
+          <th>Adet</th>
+          <th class="right">Tutar</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Web uygulaması tasarımı</td>
+          <td>1</td>
+          <td class="right">18.000 ₺</td>
+        </tr>
+        <tr>
+          <td>HTML → PDF dönüştürme modülü</td>
+          <td>1</td>
+          <td class="right">7.500 ₺</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="totals">
+      <div class="row"><span>Ara toplam</span><span>25.500 ₺</span></div>
+      <div class="row grand"><span>Genel toplam</span><span>30.600 ₺</span></div>
+    </div>
+  </body>
+</html>
